@@ -1,0 +1,6 @@
+record_id,vendor_name_observed,canonical_vendor_name,source,match_score,risk_signal,notes
+LN-001,Contoso AI Services,Contoso AI Services,LexisNexis-style Entity Match,0.97,Primary match,Exact name match on vendor record
+LN-002,Contoso AI,Contoso AI Services,LexisNexis-style Entity Match,0.89,Possible duplicate,Shortened name may refer to same entity
+LN-003,Contoso Cloud AI,Contoso AI Services,LexisNexis-style Entity Match,0.84,Possible product/entity alias,Product-branded record may refer to same third party
+LN-004,Contoso Analytics LLC,Contoso AI Services,LexisNexis-style Entity Match,0.76,Related entity review required,Potential subsidiary or unrelated firm requires Risk Advisor confirmation
+LN-005,Contoso Manufacturing Inc,Contoso AI Services,LexisNexis-style Entity Match,0.41,Low confidence,Weak match likely unrelated entity

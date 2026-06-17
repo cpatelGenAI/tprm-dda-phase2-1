@@ -1,0 +1,8 @@
+vendor,dda_name,domain,completed_date,total_questions,historically_answered_questions,artifact_count,car_rating,dda_status
+Contoso AI Services,InfoSec DDA,InfoSec,2026-02-12,42,39,5,Effective,Completed
+Contoso AI Services,Model Risk DDA,Model Risk,2025-12-08,38,31,3,Needs Improvement,Completed
+Contoso AI Services,Regulatory DDA,Regulatory,2026-01-20,27,24,3,Effective,Completed
+Contoso AI Services,Reputation DDA,Reputation,2025-11-03,19,15,2,Needs Improvement,Completed
+Contoso AI Services,Finance DDA,Finance,2025-10-15,24,18,2,Needs Improvement,Completed
+Contoso AI Services,Business Resiliency DDA,Business Resiliency,2025-08-21,31,22,2,Ineffective,Completed
+Contoso AI Services,Operational DDA,Operational,2026-03-11,29,27,4,Effective,Completed

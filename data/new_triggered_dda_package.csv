@@ -1,0 +1,8 @@
+vendor,domain,dda_name,triggered_questions,review_reason
+Contoso AI Services,InfoSec,InfoSec DDA,42,Annual refresh for AI-enabled vendor engagement
+Contoso AI Services,Model Risk,Model Risk DDA,38,AI capabilities identified in IRA and Model Risk questions triggered
+Contoso AI Services,Regulatory,Regulatory DDA,27,Regulated data processing and jurisdictional obligations indicated
+Contoso AI Services,Reputation,Reputation DDA,19,External vendor risk screening required
+Contoso AI Services,Finance,Finance DDA,24,Financial health review required for critical vendor
+Contoso AI Services,Business Resiliency,Business Resiliency DDA,31,Critical business process dependency indicated
+Contoso AI Services,Operational,Operational DDA,29,Operational dependency and fourth-party questions triggered
